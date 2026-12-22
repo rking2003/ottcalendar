@@ -42,7 +42,8 @@ Everything below is a proposal, not a confirmed requirement.
 
 ## Decisions made
 
-- 2026-12-22: The project will be built, and everything must be free of cost. As a result v1 is non-commercial: no ads or affiliate links. See the [build plan](build-plan.md).
+- 2026-12-22: The project will be built, and everything must be free of cost. See the [build plan](build-plan.md).
+- 2026-12-22: The site must be able to show ads. That makes it commercial, so TMDB's free data cannot be used.
 
 ## Open decisions
 

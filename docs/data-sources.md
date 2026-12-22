@@ -13,7 +13,7 @@ No single source reviewed is confirmed to cover everything. Metadata and "where 
 | Best for | Titles, posters, cast, original language | Deep links, new, upcoming and expiring titles | Release dates and leaving dates | Broadest India provider list |
 | Free tier | Non-commercial, with attribution | 1,000 requests/month, commercial use allowed | 2,500 credits/month, non-commercial, up to 3 countries, no release dates | None found |
 | Paid | Commercial agreement needed; $149/month reported by third parties (verify) | $59 (20k requests), $99 (100k), $299 (500k) per month. Other pages show $49 for 25k (verify) | $349 (40k credits), $599 (100k) per month | By contract |
-| Upcoming dates | Not a streaming calendar | Yes, but services and countries covered not confirmed | Paid plans; India coverage not confirmed | Site shows upcoming titles; API not confirmed |
+| Upcoming dates | Not a streaming calendar | Up to 31 days ahead, on Netflix, Prime Video, Apple TV, Disney+, Max and Mubi only | Paid plans; India coverage not confirmed | Site shows upcoming titles; API not confirmed |
 | Storage | Up to 6 months | As long as needed | Paid: while subscribed. Free: 30 days | By contract |
 | Attribution | Required | Required for public data | Not on paid plans, per pricing page | Branded links required |
 
@@ -37,7 +37,7 @@ TMDB's watch-provider data comes from JustWatch, so TMDB may be the cheapest rou
 
 ## Decision
 
-2026-12-22: everything must be free, so v1 uses **TMDB plus our own release-date table**. Paid plans are out. The [build plan](build-plan.md) replaces the recommendation below where they differ.
+2026-12-22: everything must be free and the site will show ads, so v1 uses **Movie of the Night's free plan plus our own release-date table**. TMDB is free only for non-commercial use, so it is out, as are paid plans. Upcoming titles in Movie of the Night cover only Netflix, Prime Video, Apple TV, Disney+, Max and Mubi. The [build plan](build-plan.md) replaces the recommendation below where they differ.
 
 ## Earlier recommendation
 
@@ -62,12 +62,11 @@ For each source, record for US and India: title found, platform correct, date pr
 | Current platform correct | 90% |
 | Upcoming date present and correct | 70%; below this, the hand-checked table is essential |
 
-Needed: a free TMDB key, created by the owner. The other sources are no longer part of the test.
+Needed: a free Movie of the Night key, created by the owner. The other sources are no longer part of the test.
 
 ## Questions for vendors (only if the budget changes)
 
 - TMDB: commercial price, and whether watch-provider data is included.
-- Movie of the Night: which services and countries have upcoming titles?
 - Watchmode: do release dates cover India, and how far ahead?
 
 ## Sources
