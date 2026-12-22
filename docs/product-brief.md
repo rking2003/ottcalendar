@@ -40,16 +40,18 @@ Everything below is a proposal, not a confirmed requirement.
 - **Every date has a status:** confirmed, reported, expected or released, plus a source link and a last-checked time.
 - **A series releases by season or episode,** not once.
 
+## Decisions made
+
+- 2026-12-22: The project will be built, and everything must be free of cost. As a result v1 is non-commercial: no ads or affiliate links. See the [build plan](build-plan.md).
+
 ## Open decisions
 
 | # | Decision | Working assumption |
 |---|---|---|
-| 1 | Personal or commercial (including ads and affiliate links)? | May become commercial, so avoid non-commercial-only lock-in |
-| 2 | First countries | US and India |
-| 3 | First languages | Tamil, Telugu, Hindi, Malayalam, Kannada, English |
-| 4 | Lead with calendar or catalog? | Calendar first, searchable catalog behind it |
-| 5 | Monthly data budget | Unknown |
-| 6 | Who checks upcoming dates each week? | Unknown; see data sources |
-| 7 | Name | An iOS app called "OTT Calendar" already exists; see similar sites |
+| 1 | First countries | US and India |
+| 2 | First languages | Tamil, Telugu, Hindi, Malayalam, Kannada, English |
+| 3 | Lead with calendar or catalog? | Calendar first, searchable catalog behind it |
+| 4 | Who approves upcoming dates each week? | Owner, by reviewing a pull request |
+| 5 | Name | An iOS app called "OTT Calendar" already exists; see similar sites |
 
 The owner has asked for this project before. That earlier request was not available when this was written, so any requirements in it still need to be added.

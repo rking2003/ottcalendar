@@ -35,7 +35,11 @@ Images: Watchmode does not license posters, so they must come from elsewhere.
 
 TMDB's watch-provider data comes from JustWatch, so TMDB may be the cheapest route to Sun NXT and similar services. That is the first thing to test.
 
-## Recommendation to test
+## Decision
+
+2026-12-22: everything must be free, so v1 uses **TMDB plus our own release-date table**. Paid plans are out. The [build plan](build-plan.md) replaces the recommendation below where they differ.
+
+## Earlier recommendation
 
 1. **TMDB** for metadata, posters and current availability.
 2. **Our own daily snapshot** of availability. Comparing days tells us what was newly added. Stored TMDB data must respect the 6-month limit.
@@ -58,9 +62,9 @@ For each source, record for US and India: title found, platform correct, date pr
 | Current platform correct | 90% |
 | Upcoming date present and correct | 70%; below this, the hand-checked table is essential |
 
-Needed: free keys for TMDB, Movie of the Night and Watchmode, created by the owner. Watchmode's free plan has no release dates, so its calendar needs a trial or a sales question.
+Needed: a free TMDB key, created by the owner. The other sources are no longer part of the test.
 
-## Questions for vendors
+## Questions for vendors (only if the budget changes)
 
 - TMDB: commercial price, and whether watch-provider data is included.
 - Movie of the Night: which services and countries have upcoming titles?
